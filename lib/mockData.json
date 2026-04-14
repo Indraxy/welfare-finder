@@ -1,0 +1,60 @@
+{
+  "schemes": [
+    {
+      "id": "scheme_1",
+      "title": "Senior Citizen Pension Scheme",
+      "description": "Monthly financial assistance for elderly citizens to support their daily living and medical expenses.",
+      "eligibility": {
+        "minAge": 60,
+        "maxAge": null,
+        "maxIncome": 150000,
+        "category": ["general", "sc", "st", "obc"]
+      }
+    },
+    {
+      "id": "scheme_2",
+      "title": "Rural Housing Subsidy",
+      "description": "Financial grant provided to rural households living below the poverty line to construct permanent houses.",
+      "eligibility": {
+        "minAge": 18,
+        "maxAge": null,
+        "maxIncome": 50000,
+        "category": ["bpl"]
+      }
+    },
+    {
+      "id": "scheme_3",
+      "title": "Youth Education Scholarship",
+      "description": "Merit-cum-means scholarship for minority and underprivileged students pursuing higher education.",
+      "eligibility": {
+        "minAge": 18,
+        "maxAge": 25,
+        "maxIncome": 250000,
+        "category": ["sc", "st", "obc", "minority"]
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "user_1",
+      "name": "Rajesh Kumar",
+      "age": 65,
+      "income": 120000,
+      "category": "general"
+    },
+    {
+      "id": "user_2",
+      "name": "Anita Devi",
+      "age": 45,
+      "income": 40000,
+      "category": "bpl"
+    },
+    {
+      "id": "user_3",
+      "name": "Sumit Sharma",
+      "age": 20,
+      "income": 150000,
+      "category": "obc"
+    }
+  ]
+}
